@@ -1,12 +1,12 @@
 {
-  "startedAt": "2026-11-28T19:17:14.697Z",
-  "finishedAt": "2026-11-28T19:18:35.501Z",
-  "pulledAtIso": "2026-11-28T19:18:35.501Z",
+  "startedAt": "2026-11-29T01:45:19.211Z",
+  "finishedAt": "2026-11-29T01:46:41.300Z",
+  "pulledAtIso": "2026-11-29T01:46:41.300Z",
   "counts": {
     "raw": 147,
     "normalized": 147,
-    "deduped": 1736,
-    "kept": 1677
+    "deduped": 1738,
+    "kept": 1679
   },
   "sources": {
     "rssCount": 4,
@@ -50,8 +50,8 @@
   },
   "perSource": {
     "competitions.co.nz": 290,
+    "cheapies.nz": 702,
     "contest.co.nz": 630,
-    "cheapies.nz": 700,
     "nzmcd.co.nz": 45,
     "familytimes.co.nz": 12
   }
