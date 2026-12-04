@@ -1,25 +1,25 @@
 {
-  "startedAt": "2026-12-04T03:42:43.925Z",
-  "finishedAt": "2026-12-04T03:44:09.847Z",
-  "pulledAtIso": "2026-12-04T03:44:09.847Z",
+  "startedAt": "2026-12-04T14:07:25.753Z",
+  "finishedAt": "2026-12-04T14:08:48.501Z",
+  "pulledAtIso": "2026-12-04T14:08:48.501Z",
   "counts": {
-    "raw": 147,
-    "normalized": 147,
-    "deduped": 1785,
-    "kept": 1727
+    "raw": 67,
+    "normalized": 67,
+    "deduped": 1767,
+    "kept": 1728
   },
   "sources": {
     "rssCount": 4,
     "siteCount": 4,
     "rss": {
       "https://contest.co.nz/syndication.php?fid=2&limit=151": {
-        "items": 50
+        "items": 0
       },
       "https://contest.co.nz/syndication.php?fid=13&limit=15": {
-        "items": 15
+        "items": 0
       },
       "https://contest.co.nz/syndication.php?fid=14&limit=15": {
-        "items": 15
+        "items": 0
       },
       "https://www.cheapies.nz/competition/all/feed": {
         "items": 10
@@ -50,8 +50,8 @@
   },
   "perSource": {
     "competitions.co.nz": 288,
-    "cheapies.nz": 726,
     "contest.co.nz": 656,
+    "cheapies.nz": 727,
     "nzmcd.co.nz": 45,
     "familytimes.co.nz": 12
   }
