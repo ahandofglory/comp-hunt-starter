@@ -1,11 +1,11 @@
 {
-  "startedAt": "2026-12-18T00:00:00.982Z",
-  "finishedAt": "2026-12-18T00:01:38.300Z",
-  "pulledAtIso": "2026-12-18T00:01:38.300Z",
+  "startedAt": "2026-12-18T04:25:50.041Z",
+  "finishedAt": "2026-12-18T04:27:16.984Z",
+  "pulledAtIso": "2026-12-18T04:27:16.984Z",
   "counts": {
     "raw": 147,
     "normalized": 147,
-    "deduped": 1841,
+    "deduped": 1840,
     "kept": 1783
   },
   "sources": {
